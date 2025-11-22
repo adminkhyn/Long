@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Genosas_Mjr",
+    "slug": "Genosas_Mjr",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/MJR.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/MJR.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/MJR.png",
+        "backgroundColor": "#ffffff"
+      },
+      "softwareKeyboardLayoutMode": "resize",
+      "edgeToEdgeEnabled": true,
+      "package": "com.genosasmarkjohn.genosas_mj"
+    },
+    "web": {
+      "favicon": "./assets/MJR.png"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7ad5f430-53bb-45ff-aee2-519f4c261d06"
+      }
+    }
+  }
+}
